@@ -18,7 +18,9 @@
 - 把改好的文件推送到远程地址
 
 `git add .`
+
 `git commit -m '说明改了什么'`
+
 `git push origin master`
 
 
