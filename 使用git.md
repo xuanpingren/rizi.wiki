@@ -5,12 +5,9 @@
 `git clone https://github.com/xuanpingren/rizi.git temp`
 
 
-- 把远程地址添加到orgin
+- 下拉最新版本到本地
 
 `git remote add origin https://github.com/xuanpingren/rizi`
-
-
-- 下拉最新版本到本地
 
 `git pull origin master`
 
