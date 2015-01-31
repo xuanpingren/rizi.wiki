@@ -1,6 +1,6 @@
 [ 简单的 git 命令备忘 ]
 
-- 从远程地址克隆一个版本到本地temp
+- 从远程地址克隆一个版本到本地temp文件夹
 
 `git clone https://github.com/xuanpingren/rizi.git temp`
 
