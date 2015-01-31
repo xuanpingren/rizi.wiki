@@ -10,7 +10,7 @@
 `git remote add origin https://github.com/xuanpingren/rizi`
 
 
-- 下载最新版本到本地
+- 下拉最新版本到本地
 
 `git pull origin master`
 
