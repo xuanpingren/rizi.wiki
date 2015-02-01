@@ -5,14 +5,14 @@
 `git clone https://github.com/xuanpingren/rizi.git`
 
 
-- 下拉最新版本到本地
+- 下拉最新master版本到本地
 
 `git remote add origin https://github.com/xuanpingren/rizi`
 
 `git pull origin master`
 
 
-- 把改好的文件推送到远程地址
+- 把改好的文件推送到远程机的master分支
 
 `git add .`
 
