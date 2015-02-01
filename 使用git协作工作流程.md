@@ -10,6 +10,8 @@
 
 2. 转到本地 kaifa 分支
 
+   `cd rizi`
+
    `git checkout kaifa`
 
 3. 在本地机做自己的任务。做好后（标准是可以运行没有重大漏洞）
