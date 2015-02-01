@@ -40,7 +40,7 @@
   http://ys.zhaoqipengbo.com/qinli.html
 
 - 下载源代码
-  https://github.com/xuanpingren/rizi/archive/master.zip
+  https://github.com/xuanpingren/rizi/archive/kaifa.zip
  下载后解压缩就可。主要关心两个文件，第一个是index.html，第二个是qinli.c。
     - index.html -- 提供网页界面
     - qinli.c    -- 源程序，只有一个文件。简单吧。
