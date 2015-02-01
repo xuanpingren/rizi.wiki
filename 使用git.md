@@ -23,3 +23,13 @@
 
 
 [ 更多见 https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/ ]
+
+[ 其他常用的命令 ]
+
+- 看看有哪些最近修改了却还没有提交到本地git代码库的文件
+
+  `git status -s`
+
+- 看看本地代码库的提交历史记录
+
+  `git log --oneline`
