@@ -9,16 +9,16 @@
 
 `git remote add origin https://github.com/xuanpingren/rizi`
 
-`git pull origin master`
+`git pull origin kaifa`
 
 
-- 把改好的文件推送到远程机的master分支
+- 把改好的文件推送到远程机的kaifa分支
 
 `git add .`
 
 `git commit -m '说明改了什么'`
 
-`git push origin master`
+`git push origin kaifa`
 
 
 
