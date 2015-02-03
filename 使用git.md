@@ -5,7 +5,7 @@
 `git clone https://github.com/xuanpingren/rizi.git`
 
 
-- 下拉最新master版本到本地
+- 下拉最新kaifa版本到本地
 
 `git remote add origin https://github.com/xuanpingren/rizi`
 
