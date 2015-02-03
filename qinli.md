@@ -33,7 +33,7 @@
   - 将今天的那个圈放大到原来的110% ~ 120%。
 
   - 考虑利用json存储字信息，用FastCGI加快响应速度。准备一下相关知识。
-    -- 说文解字的网络版日本人弄了 http://kanji-database.sourceforge.net/dict/swjz/index.html  提取许慎的注释，段玉裁的不要。
+    + 说文解字的网络版日本人弄了 http://kanji-database.sourceforge.net/dict/swjz/index.html  提取许慎的注释，段玉裁的不要。
 
 [ 准备 ]
 
