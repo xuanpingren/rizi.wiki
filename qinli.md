@@ -40,7 +40,7 @@
 [ 准备 ]
 
 - 先玩一下秦历
-  http://ys.zhaoqipengbo.com/qinli.html
+  http://rizi.zhaoqipengbo.com
 
 - 下载源代码
   https://github.com/xuanpingren/rizi/archive/kaifa.zip
@@ -48,7 +48,7 @@
     - index.html -- 提供网页界面
     - qinli.c    -- 源程序，只有一个文件。简单吧。
 
-- 安装mingw软件
+- 安装MinGW软件
   推荐使用mingw中的gcc来编译。下载地址 http://sourceforge.net/projects/mingw/files/Installer/
   安装好就可以使用
   在控制台敲c.BAT，编译生成可执行文件。c.BAT包含一条编译命令，mingw32-gcc -Wall -o ql.cgi qinli.c ccgi-1.1/ccgi.o
