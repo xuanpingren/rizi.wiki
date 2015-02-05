@@ -37,10 +37,7 @@
 
   - 将今天的那个圈放大到原来的110% ~ 120%。
 
-[ 准备 ]
-
-- 先玩一下秦历
-  http://rizi.zhaoqipengbo.com
+[ 准备  ]
 
 - 下载源代码
   https://github.com/xuanpingren/rizi/archive/kaifa.zip
